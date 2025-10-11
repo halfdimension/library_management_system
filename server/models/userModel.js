@@ -17,6 +17,8 @@ const userSchema=new mongoose.Schema({
         type:String,
         required:true,
         select:false,
+        // minLength:[8,"Minimum length of password must be 8 characters"]    agar password 8 se chota hua toh ye msg throw hoega
+        // maxLength:[32,"MAX length of password cannot exceed 32 characters"]
     },
     role:{
         type:String,
